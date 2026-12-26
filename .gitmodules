@@ -1,0 +1,6 @@
+[submodule "vendor/asset-gate"]
+	path = vendor/asset-gate
+	url = https://github.com/codepawl/asset-gate.git
+[submodule "vendor/fab-megascans-mcp"]
+	path = vendor/fab-megascans-mcp
+	url = https://github.com/GuangminJu/fab-megascans-mcp.git

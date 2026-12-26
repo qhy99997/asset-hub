@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "asset-hub": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/server.mjs"
+      ]
+    }
+  }
+}

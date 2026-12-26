@@ -1,0 +1,11 @@
+{
+  "name": "asset-hub",
+  "displayName": "Asset Hub",
+  "version": "0.1.0",
+  "description": "Unified 3D asset MCP combining free CC0/CC-BY libraries (Poly Haven HDRIs/PBR, ambientCG, Kenney, Quaternius, Smithsonian, SimReady) with Quixel Megascans & Fab.com search, inspection, and on-demand download.",
+  "suggestedPrompts": [
+    "Check Asset Hub status and verify Fab login",
+    "Search for a mossy rock and a forest HDRI for Godot",
+    "Download a Quixel Megascans concrete wall and convert it to GLB"
+  ]
+}

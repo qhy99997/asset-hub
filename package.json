@@ -1,0 +1,12 @@
+{
+  "name": "asset-hub",
+  "version": "0.1.0",
+  "description": "Unified 3D asset MCP plugin combining free CC0/CC-BY libraries (asset-gate) with Quixel Megascans & Fab.com (fab-megascans-mcp).",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "asset-hub": "./server.mjs"
+  }
+}
